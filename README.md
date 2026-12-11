@@ -39,3 +39,7 @@ composer test
 ```
 
 The test suite uses an injected transport and does not require a running server. Configure TLS at the HTTP endpoint in production; provide credentials through a secret store or environment variables.
+
+## Provenance
+
+This project is the Apache IoTDB counterpart of [`Yurunsoft/php-tdengine`](https://github.com/Yurunsoft/php-tdengine), a TDengine connector integration. The upstream is AGPL-3.0 and is not incorporated, so this is an independent implementation written for Apache IoTDB and referenced for scope and behaviour only; no upstream code is included.

@@ -39,3 +39,7 @@ composer test
 ```
 
 测试通过注入传输层运行，不依赖在线服务。生产环境请在 HTTP endpoint 配置 TLS，并使用环境变量或密钥管理服务提供凭据。
+
+## 上游来源
+
+本项目是 [`Yurunsoft/php-tdengine`](https://github.com/Yurunsoft/php-tdengine) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的数据管道集成。上游采用 AGPL-3.0 协议且未被引入本项目，因此本项目是面向 Apache IoTDB 独立编写的实现，仅参考上游的功能范围与行为，不含上游代码。
